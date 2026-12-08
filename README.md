@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./assets/nobysa-banner.png" alt="Nobysa Platform Banner" width="100%" />
+  <img src="./assets/nobysa-banner.png" alt="Nobysa SaaS Platform Banner" width="100%" />
 
   <h1>✨ Nobysa (نوبیسا) ✂️</h1>
   <p>
@@ -9,9 +9,10 @@
   </p>
 
   <p>
-    <a href="https://nobysa.ir"><img src="https://img.shields.io/badge/Website-nobysa.ir-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
-    <img src="https://img.shields.io/badge/Status-Production%20Active-00C48C?style=for-the-badge" alt="Status">
+    <a href="https://nobysa.ir"><img src="https://img.shields.io/badge/Website-nobysa.ir-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Website"></a>
+    <img src="https://img.shields.io/badge/Status-Production%20%7C%20Live-00C48C?style=for-the-badge" alt="Production Status">
     <img src="https://img.shields.io/badge/Architecture-Multi--Tenant%20SaaS-FFBE0B?style=for-the-badge" alt="Architecture">
+    <img src="https://img.shields.io/badge/Repository-Showcase%20%26%20Portfolio-2B2D42?style=for-the-badge" alt="Repository Type">
     <a href="#-نسخه-فارسی-persian-version"><img src="https://img.shields.io/badge/Language-EN%20%7C%20FA-blueviolet?style=for-the-badge" alt="Language"></a>
   </p>
 
@@ -27,6 +28,7 @@
 ---
 
 ### 🎯 Key Product Capabilities & Highlights
+
 * **Multi-Tenant Architecture:** Designed to serve multiple independent salons, each with customized service catalogs, working hours, staff schedules, and dedicated booking pages.
 * **Conflict-Free Scheduling Engine:** Real-time availability calculation that dynamically accounts for service durations, staff shifts, buffer times, and concurrent bookings.
 * **Automated Customer Engagement:** Integrated SMS/notification workflows for booking confirmations, schedule changes, and automated reminders to minimize no-show rates.
@@ -39,7 +41,7 @@
 ### ⚙️ How It Works (High-Level Workflow)
 
 <div align="center">
-  <img src="./assets/nobysa-workflow.png" alt="Nobysa High-Level Workflow" width="90%" />
+  <img src="./assets/nobysa-workflow.png" alt="Nobysa High-Level Workflow" width="92%" />
 </div>
 
 1. **📅 Discovery & 24/7 Self-Service Booking:** Clients explore salon profiles, select desired services and specialists, and book real-time available slots without manual phone coordination.
@@ -56,20 +58,20 @@ This project was conceived, architected, developed, and deployed end-to-end by *
 * **Core Responsibilities:**
   * **Product & System Architecture:** Designed the end-to-end SaaS data models, multi-tenant workflows, and scalable system architecture.
   * **Full-Stack Engineering:** Developed the user-facing booking interfaces, salon management dashboards, and backend APIs.
-  * **DevOps & Production Infrastructure:** Configured cloud hosting, CI/CD pipelines, domain security, SSL, and production monitoring.
+  * **Infrastructure & Deployment:** Configured cloud hosting, domain security, SSL, and production monitoring.
   * **Product Leadership:** Led technical decision-making, cross-functional collaboration, and iterative feature releases based on real user feedback.
 
 ---
 
-### 🤝 Credits & Cross-Functional Team
-Delivering Nobysa as a live commercial product was made possible through collaboration with talented specialists across design, marketing, and operations:
+### 🤝 Credits & Team Members
+Delivering Nobysa as a live commercial product was made possible through collaboration with talented specialists across engineering, infrastructure, and growth:
 
-| Name | Field / Role | Key Contributions |
+| Name | Field & Role Description | Profile / Link |
 | :--- | :--- | :--- |
-| **[Member 1 Name]** | UI/UX Design | User research, wireframing, design system, and responsive interface prototyping |
-| **[Member 2 Name]** | Sales & Business Development | Salon onboarding, B2B partnerships, and market expansion |
-| **[Member 3 Name]** | Digital Marketing & Content | Brand identity, visual assets, social media campaigns, and user acquisition |
-| **[Member 4 Name]** | [Enter Role / Field] | [Brief summary of contribution] |
+| **Arash Foroughi** | **DevOps Engineer** — Cloud infrastructure, deployment pipelines, and server reliability | [arashforoughi.com](https://arashforoughi.com/) |
+| **Armin Yaghoubi** | **Software Developer** — Feature development, application logic, and system implementation | `[Add Link]` |
+| **Saeed Zamani** | **Frontend Developer & SEO Specialist** — Responsive UI implementation, web performance, and search engine optimization | `[Add Link]` |
+| **Aref Nemati** | **DevOps Engineer** — Server administration, CI/CD automation, and operational stability | `[Add Link]` |
 
 ---
 
@@ -114,16 +116,16 @@ Interested in learning more about the product architecture, engineering decision
 
 * **معماری سیستم و محصول:** طراحی مدل‌های داده SaaS، جریان‌های کاری پیچیده نوبت‌دهی و معماری مقیاس‌پذیر.
 * **توسعه Full-Stack:** پیاده‌سازی رابط‌های کاربری واکنش‌گرا، پنل‌های مدیریتی و سرویس‌های سمت سرور (Backend APIs).
-* **زیرساخت و DevOps:** راه‌اندازی سرورهای عملیاتی، امنیت دامنه، استقرار مداوم و پایش پایداری سیستم.
+* **زیرساخت و استقرار:** راه‌اندازی سرورهای عملیاتی، امنیت دامنه و پایش پایداری سیستم.
 
 #### 🤝 تیم و همکاران پروژه
-پیشبرد بخش‌های طراحی، بازاریابی و توسعه بازار نوبیسا با همراهی افراد زیر انجام شده است:
+پیشبرد بخش‌های فنی، طراحی و توسعه بازار نوبیسا با همراهی افراد زیر انجام شده است:
 
-| نام و نام خانوادگی | حوزه همکاری / نقش | شرح فعالیت‌ها |
+| نام و نام خانوادگی | حوزه کاری و شرح فعالیت | لینک ارتباطی |
 | :--- | :--- | :--- |
-| **[نام فرد اول]** | طراحی رابط و تجربه کاربری (UI/UX) | طراحی تجربه کاربری، وایرفریم و رابط بصری پلتفرم |
-| **[نام فرد دوم]** | فروش و توسعه کسب‌وکار | جذب سالن‌ها، مذاکرات B2B و توسعه بازار |
-| **[نام فرد سوم]** | بازاریابی دیجیتال و تولید محتوا | هویت بصری، مدیریت شبکه‌های اجتماعی و کمپین‌های جذب کاربر |
-| **[نام فرد چهارم]** | [حوزه کاری را وارد کنید] | [توضیح کوتاه] |
+| **آرش فروغی** | **مهندس دواپس (DevOps Engineer)** — مدیریت زیرساخت ابری، استقرار و پایداری سرورها | [arashforoughi.com](https://arashforoughi.com/) |
+| **آرمین یعقوبی** | **توسعه‌دهنده نرم‌افزار (Software Developer)** — توسعه قابلیت‌ها، منطق برنامه و پیاده‌سازی بخش‌های فنی | `[لینک اضافه شود]` |
+| **سعید زمانی** | **توسعه‌دهنده فرانت‌اند و متخصص سئو (Frontend & SEO)** — پیاده‌سازی رابط کاربری، بهینه‌سازی عملکرد و سئو | `[لینک اضافه شود]` |
+| **عارف نعمتی** | **مهندس دواپس (DevOps Engineer)** — مدیریت سرورها، اتوماسیون استقرار و پایداری زیرساخت | `[لینک اضافه شود]` |
 
 </div>
