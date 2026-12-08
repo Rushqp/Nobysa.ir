@@ -69,9 +69,9 @@ Delivering Nobysa as a live commercial product was made possible through collabo
 | Name | Field & Role Description | Profile / Link |
 | :--- | :--- | :--- |
 | **Arash Foroughi** | **DevOps Engineer** — Cloud infrastructure, deployment pipelines, and server reliability | [arashforoughi.com](https://arashforoughi.com/) |
-| **Armin Yaghoubi** | **Software Developer** — Feature development, application logic, and system implementation | `[Add Link]` |
-| **Saeed Zamani** | **Frontend Developer & SEO Specialist** — Responsive UI implementation, web performance, and search engine optimization | `[Add Link]` |
-| **Aref Nemati** | **DevOps Engineer** — Server administration, CI/CD automation, and operational stability | `[Add Link]` |
+| **Armin Yaghoubi** | **Software Developer** — Feature development, application logic, and system implementation | `*` |
+| **Saeed Zamani** | **Frontend Developer & SEO Specialist** — Responsive UI implementation, web performance, and search engine optimization | `*` |
+| **Aref Nemati** | **DevOps Engineer** — Server administration, CI/CD automation, and operational stability | `*` |
 
 ---
 
@@ -124,8 +124,8 @@ Interested in learning more about the product architecture, engineering decision
 | نام و نام خانوادگی | حوزه کاری و شرح فعالیت | لینک ارتباطی |
 | :--- | :--- | :--- |
 | **آرش فروغی** | **مهندس دواپس (DevOps Engineer)** — مدیریت زیرساخت ابری، استقرار و پایداری سرورها | [arashforoughi.com](https://arashforoughi.com/) |
-| **آرمین یعقوبی** | **توسعه‌دهنده نرم‌افزار (Software Developer)** — توسعه قابلیت‌ها، منطق برنامه و پیاده‌سازی بخش‌های فنی | `[لینک اضافه شود]` |
-| **سعید زمانی** | **توسعه‌دهنده فرانت‌اند و متخصص سئو (Frontend & SEO)** — پیاده‌سازی رابط کاربری، بهینه‌سازی عملکرد و سئو | `[لینک اضافه شود]` |
-| **عارف نعمتی** | **مهندس دواپس (DevOps Engineer)** — مدیریت سرورها، اتوماسیون استقرار و پایداری زیرساخت | `[لینک اضافه شود]` |
+| **آرمین یعقوبی** | **توسعه‌دهنده نرم‌افزار (Software Developer)** — توسعه قابلیت‌ها، منطق برنامه و پیاده‌سازی بخش‌های فنی | `*` |
+| **سعید زمانی** | **توسعه‌دهنده فرانت‌اند و متخصص سئو (Frontend & SEO)** — پیاده‌سازی رابط کاربری، بهینه‌سازی عملکرد و سئو | `*` |
+| **عارف نعمتی** | **مهندس دواپس (DevOps Engineer)** — مدیریت سرورها، اتوماسیون استقرار و پایداری زیرساخت | `*` |
 
 </div>
